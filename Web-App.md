@@ -10,10 +10,10 @@ Other useful links:
 
 # Usage
 ## Via docker-compose (recommended)
-#### Requirements
+**Requirements**
 * docker-compose: https://docs.docker.com/compose/install/
 
-
+#### Steps
 * Create a folder and create a file called `docker-compose.yml` under that folder
 ```yml
 version: "3.4"
