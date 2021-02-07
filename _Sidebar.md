@@ -1,4 +1,4 @@
-1. [howto-archive](/_user_manual_/howto_archive.md)
-1. [howto-react](/_user_manual_/howto_archive.md)
-1. [howto-script](/_user_manual_/howto_script.md)
-1. [Docker](/_user_manual_/howto_archive-docker.md)
+1. [howto-archive](https://github.com/yazilim-vip/yvip-howto-archive/wiki/Home)
+2. [howto-react](https://github.com/yazilim-vip/yvip-howto-archive/wiki/howto_react)
+3. [howto-script](https://github.com/yazilim-vip/yvip-howto-archive/wiki/howto_script)
+4. [Docker](https://github.com/yazilim-vip/yvip-howto-archive/wiki/Docker)
