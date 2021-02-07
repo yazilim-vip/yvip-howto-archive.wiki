@@ -95,7 +95,7 @@ npm install --save @yazilimvip/howto-script
     -h  --help      Display this help.
 ```
 
-### HowTo Script Docker Image
+### Docker
 
 **Docker Image:** https://hub.docker.com/r/yazilimvip/howto-script
 
