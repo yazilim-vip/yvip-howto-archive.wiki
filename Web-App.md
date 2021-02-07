@@ -9,11 +9,11 @@ Other useful links:
 * https://www.npmjs.com/package/@yazilim-vip/howto-script
 
 # Usage
-
-## Requirements
+## Via docker-compose (recommended)
+#### Requirements
 * docker-compose: https://docs.docker.com/compose/install/
 
-## Via docker-compose (recommended)
+
 * Create a folder and create a file called `docker-compose.yml` under that folder
 ```yml
 version: "3.4"
