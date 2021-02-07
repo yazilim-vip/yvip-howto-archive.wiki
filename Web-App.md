@@ -15,24 +15,24 @@ Other useful links:
 
 #### Steps
 * Create a folder and create a file called `docker-compose.yml` under that folder
-```yml
-version: "3.4"
-services:
-  webapp:
-    image: yazilimvip/howto-react:<version>
-    ports:
-      - "5100:80"
-    environment:
-      - "API_URL=http://localhost:5000"
-    depends_on:
-      - service
-  service:
-    image: yazilimvip/howto-script:0.10.2
-    volumes:
-      - /path/to/your/howto:/usr/src/app/howto
-    ports:
-      - "5000:5000"
-```
+    ```yml
+    version: "3.4"
+    services:
+    webapp:
+        image: yazilimvip/howto-react:<version>
+        ports:
+        - "5100:80"
+        environment:
+        - "API_URL=http://localhost:5000"
+        depends_on:
+        - service
+    service:
+        image: yazilimvip/howto-script:0.10.2
+        volumes:
+        - /path/to/your/howto:/usr/src/app/howto
+        ports:
+        - "5000:5000"
+    ```
 * Run the following command to start containers
    ```bash
     docker-compose up -d
