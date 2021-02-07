@@ -10,6 +10,9 @@ Other useful links:
 
 # Usage
 
+## Requirements
+* docker-compose: https://docs.docker.com/compose/install/
+
 ## Via docker-compose (recommended)
 * Create a folder and create a file called `docker-compose.yml` under that folder
 ```yml
