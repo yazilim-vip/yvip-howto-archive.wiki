@@ -36,7 +36,3 @@ export const  Example = () => (
 
 ### Examples
 * [Yazilim VIP HowTo Archive:](https://howto.yazilim.vip) 
-
-## License
-
-MIT © [Yazilim VIP](https://github.com/yazilim-vip/react-howto)
