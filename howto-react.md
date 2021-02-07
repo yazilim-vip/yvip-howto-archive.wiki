@@ -1,10 +1,3 @@
-# Index
-* [howto-archive](/_user_manual_/howto_archive.md)
-* **howto-react**
-* [howto-script](/_user_manual_/howto_script.md)
-* [Docker](/_user_manual_/howto_archive-docker.md)
-
-# react-howto
 [![NPM](https://img.shields.io/npm/v/@yazilim-vip/howto-react.svg)](https://www.npmjs.com/package/@yazilim-vip/howto-react) 
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-typescript-brightgreen.svg)](https://standardjs.com) 
 [![License](https://img.shields.io/github/license/yazilim-vip/howto-react)](https://github.com/yazilim-vip/howto-react/blob/main/LICENSE)
