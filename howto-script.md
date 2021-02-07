@@ -106,6 +106,3 @@ docker run -v <host_howto_dir>:/usr/src/app/howto \
   -p <port>:<port> \
   --name howto-archive yazilimvip/howto-archive:latest
 ```
-
-## License
-MIT © [yazilim.vip](https://www.yazilim.vip)
