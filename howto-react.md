@@ -3,6 +3,7 @@
 [![License](https://img.shields.io/github/license/yazilim-vip/howto-react)](https://github.com/yazilim-vip/howto-react/blob/main/LICENSE)
 [![Stars](https://img.shields.io/github/stars/yazilim-vip/howto-react)](https://github.com/yazilim-vip/howto-react)
 
+A reusable ReactJS Component Library for HowTo Archive
 
 ## Install
 Install with yarn
